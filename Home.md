@@ -13,7 +13,7 @@ Project re-using meteorological data from Slovak hydrometeorological institute w
 **Used technologies:**
 * TBD
 
-**Additional info: **
+**Additional info:**
 * [Presentation](https://docs.google.com/presentation/d/19pMuDhH_grsPXN91-ifQOG5laebJgrK2vKkRTSauLKI/edit?usp=sharing)
 * [Data harvester](https://morph.io/soit-sk/scraper-shmu-observations)
 * [INSPIRE download service](http://5.189.139.50:8080/SensorThingsServer-1.0_SKMETEO/v1.0)

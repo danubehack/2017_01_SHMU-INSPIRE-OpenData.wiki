@@ -1,4 +1,4 @@
-Welcome to the Open soil map project wiki!
+Welcome to the Slovak hydrometeorological institute INSPIRE & OpenData project wiki!
 
 **Team:**
 Peter Hanečák, Kathi Schleidt, Tomáš Kliment

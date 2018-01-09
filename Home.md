@@ -1,4 +1,4 @@
-Welcome to the 2017_01_SHMU-INSPIRE-OpenData wiki!
+Welcome to the Open soil map project wiki!
 
 **Team:**
 Peter Hanečák, Kathi Schleidt, Tomáš Kliment

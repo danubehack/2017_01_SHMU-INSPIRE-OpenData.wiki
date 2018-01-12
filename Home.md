@@ -13,6 +13,7 @@ Project re-using meteorological data from Slovak hydrometeorological institute w
 **Used technologies:**
 * SensorThings API
 * Open Layers
+* [SensorThings API GitHub](https://github.com/FraunhoferIOSB/SensorThingsServer)
 
 **Additional info:**
 * [Presentation](https://docs.google.com/presentation/d/19pMuDhH_grsPXN91-ifQOG5laebJgrK2vKkRTSauLKI/edit?usp=sharing)

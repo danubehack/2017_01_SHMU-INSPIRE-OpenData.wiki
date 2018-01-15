@@ -23,7 +23,7 @@ Project re-using meteorological data from Slovak hydrometeorological institute w
 * [Frauenhofer IOSB SensorThings API](https://github.com/FraunhoferIOSB/SensorThingsServer )
 
 Parameters description:
-obs_stn ... kod stanice <code of station>
+obs_stn ... kod stanice {code of station}
 cccc    ... 4-znakovy kod stanice (ICAO) <4letter ICAO code of station>
 name    ... nazov stanice <name of station>
 lat     ... poloha stanice <lat of station>

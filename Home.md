@@ -22,6 +22,32 @@ Project re-using meteorological data from Slovak hydrometeorological institute w
 * [Web map app](http://klimeto.com/projects/2017/danubehack/app/map.html)
 * [Frauenhofer IOSB SensorThings API](https://github.com/FraunhoferIOSB/SensorThingsServer )
 
+Parameters description:
+obs_stn ... kod stanice <code of station>
+cccc    ... 4-znakovy kod stanice (ICAO) <4letter ICAO code of station>
+
+name    ... nazov stanice <name of station>
+
+lat     ... poloha stanice <lat of station>
+
+lon     ... poloha stanice <lon of station>
+
+elev    ... nadmorska vyska terenu stanice <elevation of station>
+
+date    ... cas pozorovania v UTC <time of measurement>
+
+ta_2m   ... teplota vzduchu v 2m v [°C] <air temperature in 2m height in [°C]>
+
+pa      ... stanicny tlak v [hPa] <pressure>
+
+rh      ... relativna vlhkost v [%] <relative humidity>
+
+pr_1h   ... uhrn zrazok za 1 hodinu k terminu pozorovania v [mm] <1 hour precipitaion for the time of measurement>
+
+ws_avg  ... rychlost vetra [m/s] <wind speed>
+
+wd_avg  ... smer vetra [°] <wind direction>
+
 
 
 
